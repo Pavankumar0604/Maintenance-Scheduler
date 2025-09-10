@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Maintenance-Scheduler/static/css/main.495d7d40.css",
+    "main.js": "/Maintenance-Scheduler/static/js/main.83f000a5.js",
+    "static/js/453.9ea6c3f6.chunk.js": "/Maintenance-Scheduler/static/js/453.9ea6c3f6.chunk.js",
+    "index.html": "/Maintenance-Scheduler/index.html",
+    "main.495d7d40.css.map": "/Maintenance-Scheduler/static/css/main.495d7d40.css.map",
+    "main.83f000a5.js.map": "/Maintenance-Scheduler/static/js/main.83f000a5.js.map",
+    "453.9ea6c3f6.chunk.js.map": "/Maintenance-Scheduler/static/js/453.9ea6c3f6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.495d7d40.css",
+    "static/js/main.83f000a5.js"
+  ]
+}
